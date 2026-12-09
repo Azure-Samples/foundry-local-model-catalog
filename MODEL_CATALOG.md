@@ -4,16 +4,16 @@ This document is a snapshot of the model catalog available on Foundry Local on A
 
 | Field | Value |
 |-------|-------|
-| **Snapshot date (UTC)** | 2026-11-19 |
-| **Catalog version** | `2026-11-19T18:03:54.575106+00:00` |
-| **Catalog last sync (UTC)** | `2026-11-19T18:03:42.971040+00:00` |
-| **Total entries** | 213 |
+| **Snapshot date (UTC)** | 2026-12-09 |
+| **Catalog version** | `2026-12-09T01:16:22.691457+00:00` |
+| **Catalog last sync (UTC)** | `2026-12-09T01:16:12.168225+00:00` |
+| **Total entries** | 219 |
 | **ONNX entries** | 76 |
-| **vLLM entries** | 137 |
+| **vLLM entries** | 143 |
 | **Automatic-speech-recognition models** | 28 |
-| **Chat-completion models** | 170 |
+| **Chat-completion models** | 175 |
 | **Embeddings models** | 14 |
-| **Vision-language-chat models** | 1 |
+| **Vision-language-chat models** | 2 |
 
 ## Catalog Schema
 
@@ -113,6 +113,7 @@ Archived models are excluded. Only the latest non-archived numeric AML asset ver
 | nemotron-3.5-asr-streaming-0.6b | nemotron-3.5-asr-streaming-0.6b-cuda-gpu | Microsoft | automatic-speech-recognition | ONNX | GPU | CUDAExecutionProvider | nemotron-3.5-asr-streaming-0.6b-cuda-gpu:3 | azureml://registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-cuda-gpu/versions/3 |
 | nemotron-speech-streaming-en-0.6b | nemotron-speech-streaming-en-0.6b-cuda-gpu | Microsoft | automatic-speech-recognition | ONNX | GPU | CUDAExecutionProvider | nemotron-speech-streaming-en-0.6b-cuda-gpu:2 | azureml://registries/azureml/models/nemotron-speech-streaming-en-0.6b-cuda-gpu/versions/2 |
 | nemotron-speech-streaming-es-0.6b | nemotron-speech-streaming-es-0.6b-ft-cuda-gpu | Microsoft | automatic-speech-recognition | ONNX | GPU | CUDAExecutionProvider | nemotron-speech-streaming-es-0.6b-ft-cuda-gpu:2 | azureml://registries/azureml/models/nemotron-speech-streaming-es-0.6b-ft-cuda-gpu/versions/2 |
+| qwen3-4b | Qwen-Qwen3-4B | — | chat-completion | vllm | — | — | Qwen-Qwen3-4B:1 | azureml://registries/azure-foundrylocalonazurelocal/models/Qwen-Qwen3-4B/versions/1 |
 | qwen2.5-0.5b-instruct | Qwen-Qwen2.5-0.5B-Instruct | — | chat-completion | vllm | — | — | Qwen-Qwen2.5-0.5B-Instruct:1 | azureml://registries/azure-foundrylocalonazurelocal/models/Qwen-Qwen2.5-0.5B-Instruct/versions/1 |
 | deepseek-r1-distill-qwen-1.5b | deepseek-ai-DeepSeek-R1-Distill-Qwen-1.5B | — | chat-completion | vllm | — | — | deepseek-ai-DeepSeek-R1-Distill-Qwen-1.5B:1 | azureml://registries/azure-foundrylocalonazurelocal/models/deepseek-ai-DeepSeek-R1-Distill-Qwen-1.5B/versions/1 |
 | qwen3-0.6b | Qwen-Qwen3-0.6B | — | chat-completion | vllm | — | — | Qwen-Qwen3-0.6B:1 | azureml://registries/azure-foundrylocalonazurelocal/models/Qwen-Qwen3-0.6B/versions/1 |
@@ -250,3 +251,8 @@ Archived models are excluded. Only the latest non-archived numeric AML asset ver
 | cosmos3-edge | nvidia-Cosmos3-Edge | — | chat-completion | vllm | — | — | nvidia-Cosmos3-Edge:1 | azureml://registries/azure-foundrylocalonazurelocal/models/nvidia-Cosmos3-Edge/versions/1 |
 | clip-vit-b-32-laion2b-s34b-b79k | laion-CLIP-ViT-B-32-laion2B-s34B-b79K | — | embeddings | vllm | — | — | laion-CLIP-ViT-B-32-laion2B-s34B-b79K:2 | azureml://registries/azure-foundrylocalonazurelocal/models/laion-CLIP-ViT-B-32-laion2B-s34B-b79K/versions/2 |
 | nemotron-mini-4b-instruct | nvidia-Nemotron-Mini-4B-Instruct | — | chat-completion | vllm | — | — | nvidia-Nemotron-Mini-4B-Instruct:1 | azureml://registries/azure-foundrylocalonazurelocal/models/nvidia-Nemotron-Mini-4B-Instruct/versions/1 |
+| qwen3.8-27b | Qwen-Qwen3.8-27B | — | chat-completion | vllm | — | — | Qwen-Qwen3.8-27B:1 | azureml://registries/azure-foundrylocalonazurelocal/models/Qwen-Qwen3.8-27B/versions/1 |
+| nvidia-nemotron-3-nano-30b-a3b-fp8 | nvidia-NVIDIA-Nemotron-3-Nano-30B-A3B-FP8 | — | chat-completion | vllm | — | — | nvidia-NVIDIA-Nemotron-3-Nano-30B-A3B-FP8:1 | azureml://registries/azure-foundrylocalonazurelocal/models/nvidia-NVIDIA-Nemotron-3-Nano-30B-A3B-FP8/versions/1 |
+| qwen3.8-27b-fp8 | Qwen-Qwen3.8-27B-FP8 | — | vision-language-chat | vllm | — | — | Qwen-Qwen3.8-27B-FP8:1 | azureml://registries/azure-foundrylocalonazurelocal/models/Qwen-Qwen3.8-27B-FP8/versions/1 |
+| sarvam-30b | sarvamai-sarvam-30b | — | chat-completion | vllm | — | — | sarvamai-sarvam-30b:1 | azureml://registries/azure-foundrylocalonazurelocal/models/sarvamai-sarvam-30b/versions/1 |
+| sarvam-105b-fp8 | sarvamai-sarvam-105b-fp8 | — | chat-completion | vllm | — | — | sarvamai-sarvam-105b-fp8:1 | azureml://registries/azure-foundrylocalonazurelocal/models/sarvamai-sarvam-105b-fp8/versions/1 |
