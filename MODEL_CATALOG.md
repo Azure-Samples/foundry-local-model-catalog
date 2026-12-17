@@ -4,9 +4,9 @@ This document is a snapshot of the model catalog available on Foundry Local on A
 
 | Field | Value |
 |-------|-------|
-| **Snapshot date (UTC)** | 2026-12-16 |
-| **Catalog version** | `2026-12-16T01:16:27.451382+00:00` |
-| **Catalog last sync (UTC)** | `2026-12-16T01:16:16.168247+00:00` |
+| **Snapshot date (UTC)** | 2026-12-17 |
+| **Catalog version** | `2026-12-17T01:16:28.143428+00:00` |
+| **Catalog last sync (UTC)** | `2026-12-17T01:16:16.270811+00:00` |
 | **Total entries** | 221 |
 | **ONNX entries** | 76 |
 | **vLLM entries** | 145 |
