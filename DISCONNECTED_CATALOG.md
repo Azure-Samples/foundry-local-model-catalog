@@ -257,7 +257,8 @@ Agentic Retrieval brings agentic AI capabilities to disconnected edge and hybrid
  
 | Version | Release Date | Required ALDO Version | Download Link | Notes |
 |---------|--------------|-----------------------|---------------|-------|
-| 1.2612.111 (Latest) | December 2026 | 2605.X.X | [Download](https://azurestackreleases.download.prss.microsoft.com/dbazure/ALDO/ExpansionPacks/FoundryLocalAgenticRetrieval/1.2612.111/azurelocal.pxp.microsoft.foundrylocal.agenticretrieval.k8sextension.1.2612.111.zip) | |
+| 1.2612.113 (Latest) | December 2026 | 2605.X.X | [Download](https://azurestackreleases.download.prss.microsoft.com/dbazure/ALDO/ExpansionPacks/FoundryLocalAgenticRetrieval/1.2612.113/azurelocal.pxp.microsoft.foundrylocal.agenticretrieval.k8sextension.1.2612.113.zip) | |
+| 1.2612.111 | December 2026 | 2605.X.X | [Download](https://azurestackreleases.download.prss.microsoft.com/dbazure/ALDO/ExpansionPacks/FoundryLocalAgenticRetrieval/1.2612.111/azurelocal.pxp.microsoft.foundrylocal.agenticretrieval.k8sextension.1.2612.111.zip) | |
 | 1.2612.110 | December 2026 | 2605.X.X | [Download](https://azurestackreleases.download.prss.microsoft.com/dbazure/ALDO/ExpansionPacks/FoundryLocalAgenticRetrieval/1.2612.110/azurelocal.pxp.microsoft.foundrylocal.agenticretrieval.k8sextension.1.2612.110.zip) | |
 | 1.2611.101 | November 2026 | 2605.X.X | [Download](https://azurestackreleases.download.prss.microsoft.com/dbazure/ALDO/ExpansionPacks/FoundryLocalAgenticRetrieval/1.2611.101/azurelocal.pxp.microsoft.foundrylocal.agenticretrieval.k8sextension.1.2611.101.zip) | |
 | 1.2611.96 | November 2026 | 2605.X.X | [Download](https://azurestackreleases.download.prss.microsoft.com/dbazure/ALDO/ExpansionPacks/FoundryLocalAgenticRetrieval/1.2611.96/azurelocal.pxp.microsoft.foundrylocal.agenticretrieval.k8sextension.1.2611.96.zip) | |
