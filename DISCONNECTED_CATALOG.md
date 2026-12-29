@@ -14,8 +14,6 @@ This document provides a snapshot of the Foundry Local extension expansion packs
 
 ## Model Catalog for Azure Local Disconnected Operations
 
-For the newly listed registry entries, `3.261221.6` groups model packs published in December 2026; it does not establish the minimum compatible extension version. `Not verified` indicates unavailable confirmation for the corresponding field. Model ID versions and expansion-pack versions can differ.
-
 | Alias       | Framework | Compute | Model ID | Supported Foundry Extension Version | Model Download Link |
 |-------------|-----------|---------|----------|-------------------------------------|---------------------|
 | deepseek-r1-14b | ONNX | GPU | deepseek-r1-distill-qwen-14b-cuda-gpu:4 | 0.260630.27 | [4.0.0](https://azurestackreleases.download.prss.microsoft.com/dbazure/ALDO/ExpansionPacks/FoundryLocalModels/4.0.0-azurelocal.pxp.foundrylocal.deepseek-r1-14b.gpu.model/azurelocal.pxp.foundrylocal.deepseek-r1-14b.gpu.model.4.0.0.zip) |
